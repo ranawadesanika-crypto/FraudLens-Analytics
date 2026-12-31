@@ -1,4 +1,4 @@
-# FraudLens Analytics
+﻿# FraudLens Analytics
 
 An end-to-end fraud detection, risk analysis, and investigation platform combining machine learning, Streamlit, SQL, and Power BI.
 
@@ -42,9 +42,9 @@ The system uses engineered transaction features and a trained classification mod
 
 | Risk Score | Classification |
 |---|---|
-| 0.80–1.00 | High Risk |
-| 0.40–0.79 | Medium Risk |
-| 0.00–0.39 | Low Risk |
+| >= 0.80 | High Risk |
+| 0.40 to below 0.80 | Medium Risk |
+| Below 0.40 | Low Risk |
 
 These are project-defined thresholds, not universal industry standards.
 
@@ -76,3 +76,4 @@ Development and integration in progress. Features require final end-to-end testi
 - Role-based authentication
 - Cloud deployment
 - Real-world data validation
+
