@@ -77,3 +77,14 @@ Development and integration in progress. Features require final end-to-end testi
 - Cloud deployment
 - Real-world data validation
 
+
+## Application Screenshots
+
+### Executive Dashboard
+![Executive Dashboard](docs/screenshots/dashboard.png)
+
+### Live Transaction Screening
+![Live Screening](docs/screenshots/screening.png)
+
+### Fraud Alert Management
+![Alert Management](docs/screenshots/alerts.png)
