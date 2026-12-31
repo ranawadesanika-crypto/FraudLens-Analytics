@@ -735,14 +735,19 @@ def render_main(page):
 
             else:
 
-                if RAW_PATH.exists():
+                demo_path = Path("data/demo_transactions.csv")
+                sample_path = RAW_PATH if RAW_PATH.exists() else demo_path
+
+                if sample_path.exists():
+
+                    sample_limit = 10000 if sample_path == RAW_PATH else 100
 
                     sample_size = st.number_input(
                         "Sample Size",
                         min_value=1,
-                        max_value=10000,
-                        value=1000,
-                        step=100,
+                        max_value=sample_limit,
+                        value=min(1000, sample_limit),
+                        step=100 if sample_limit > 100 else 1,
                     )
 
                     if st.button(
@@ -752,7 +757,7 @@ def render_main(page):
 
                         st.session_state["batch_input"] = (
                             pd.read_csv(
-                                RAW_PATH,
+                                sample_path,
                                 nrows=int(sample_size),
                             )
                         )
@@ -769,7 +774,7 @@ def render_main(page):
                 else:
 
                     st.warning(
-                        "Raw transaction dataset unavailable."
+                        "Sample transaction dataset unavailable."
                     )
 
             if batch_input is not None:
