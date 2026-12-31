@@ -1,0 +1,6 @@
+Metric,Value
+Transactions Analysed,11643.0
+Actual Fraud Cases,1643.0
+Predicted Fraud Cases,1664.0
+High Risk Transactions,1597.0
+Average Risk Score,14.15
